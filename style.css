@@ -137,6 +137,42 @@ summary:hover {
     color: #cc0000;
 }
 
+/* Navigation bar */
+nav {
+    background-color: #990000;
+    padding: 15px;
+    margin-bottom: 35px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Navigation links container */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Navigation links */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+nav a:hover {
+    background-color: #660000;
+}
+
+/* Current page */
+nav a.active {
+    background-color: #660000;
+    border-bottom: 2px solid #ffffff;
+}
 /* Mobile formatting */
 @media (max-width: 768px) {
     body {
@@ -150,4 +186,5 @@ summary:hover {
     img {
         max-height: 250px;
     }
+
 }
