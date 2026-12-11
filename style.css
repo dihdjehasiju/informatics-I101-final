@@ -173,6 +173,44 @@ nav a.active {
     background-color: #660000;
     border-bottom: 2px solid #ffffff;
 }
+
+/* R project image and text layout */
+.r-project {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 25px 0;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    max-width: 850px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* R project images */
+.r-project img {
+    width: 45%;
+    max-height: 250px;
+    object-fit: contain;
+}
+
+/* R project descriptions */
+.r-project p {
+    flex: 1;
+}
+
+/* Mobile formatting */
+@media (max-width: 768px) {
+    .r-project {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .r-project img {
+        width: 100%;
+    }
+}
+
 /* Mobile formatting */
 @media (max-width: 768px) {
     body {
